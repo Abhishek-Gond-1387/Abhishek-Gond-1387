@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="132" viewBox="0 0 412 132" role="img" aria-label="DSV_LAB_EXP repository">
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    .glow { animation: pulse 2.8s ease-in-out infinite; }
+  </style>
+  <rect x="0.5" y="0.5" width="411" height="131" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="20" y="28" width="76" height="76" rx="8" fill="#eaeef2"/>
+  <path d="M50,42h4v4h-4zM54,42h4v4h-4zM58,42h4v4h-4zM62,42h4v4h-4zM54,46h4v4h-4zM58,46h4v4h-4zM54,50h4v4h-4zM58,50h4v4h-4zM50,54h4v4h-4zM62,54h4v4h-4zM46,58h4v4h-4zM66,58h4v4h-4zM42,62h4v4h-4zM70,62h4v4h-4zM38,66h4v4h-4zM74,66h4v4h-4zM38,70h4v4h-4zM74,70h4v4h-4zM38,74h4v4h-4zM74,74h4v4h-4zM42,78h4v4h-4zM46,78h4v4h-4zM50,78h4v4h-4zM54,78h4v4h-4zM58,78h4v4h-4zM62,78h4v4h-4zM66,78h4v4h-4zM70,78h4v4h-4z" fill="#57606a" shape-rendering="crispEdges"/>
+  <path class="glow" d="M54,62h4v4h-4zM58,62h4v4h-4zM50,66h4v4h-4zM54,66h4v4h-4zM58,66h4v4h-4zM62,66h4v4h-4zM46,70h4v4h-4zM50,70h4v4h-4zM54,70h4v4h-4zM58,70h4v4h-4zM62,70h4v4h-4zM66,70h4v4h-4zM42,74h4v4h-4zM46,74h4v4h-4zM50,74h4v4h-4zM54,74h4v4h-4zM58,74h4v4h-4zM62,74h4v4h-4zM66,74h4v4h-4zM70,74h4v4h-4z" fill="#24292f" shape-rendering="crispEdges"/>
+  <text x="112" y="34" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">DSV_LAB_EXP</text>
+  <text x="112" y="54" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">DSV Lab Experiments 01-10 in Jupyter</text>
+  <text x="112" y="70" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Notebooks.</text>
+  <circle cx="116" cy="109" r="4" fill="#DA5B0B"/>
+  <text x="124" y="113" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Jupyter Notebook</text>
+  <g transform="translate(132.8, 0)">
+    <path d="M120,104h2v2h-2z M116,106h10v2h-10z M118,108h6v2h-6z M117,110h3v2h-3z M122,110h3v2h-3z" fill="#1a7f37" shape-rendering="crispEdges"/>
+    <text x="132" y="113" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">0</text>
+  </g>
+</svg>
