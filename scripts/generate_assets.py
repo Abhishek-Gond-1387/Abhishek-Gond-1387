@@ -53,9 +53,9 @@ def _http_get(url: str, accept: str = "application/vnd.github+json") -> tuple[by
 
 
 def _format_commit_line(repo_name: str, msg: str) -> str:
-    tag = SHORT_REPO.get(repo_name, repo_name[:8])
+    tag = SHORT_REPO.get(repo_name, repo_name[:10])
     clean_msg = re.sub(r"^(feat|fix|chore|docs)\([^)]*\):\s*", "", msg, flags=re.I)
-    return f"{tag}: {clean_msg}"[:15].rstrip()
+    return f"{tag}: {clean_msg}"[:20].rstrip()
 
 
 def _parse_contributions(html_text: str) -> tuple[int, int, int, list[list[int]]]:

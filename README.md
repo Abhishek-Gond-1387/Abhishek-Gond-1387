@@ -30,7 +30,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
   </picture>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/Abhishek-Gond-1387/Abacus">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-abacus-dark.svg" />
@@ -88,4 +88,4 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
   </picture>
 </p>
 
-Pixel Studio · Made with [GitSkins](https://gitskins.com)
+Pixel Studio · made with [GitSkins](https://gitskins.com)

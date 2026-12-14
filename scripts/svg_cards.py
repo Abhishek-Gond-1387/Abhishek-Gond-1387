@@ -147,7 +147,7 @@ FONT_STACK = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, s
 MONO_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
 
-def _pixelated_avatar_data_uri(avatar_path: Path, grid_px: int = 36) -> str:
+def _pixelated_avatar_data_uri(avatar_path: Path, grid_px: int = 24) -> str:
     """Downscale avatar to a crisp pixel-art PNG and return base64 data URI."""
     img = Image.open(avatar_path).convert("RGB")
     small = img.resize((grid_px, grid_px), Image.Resampling.BILINEAR)
@@ -198,13 +198,8 @@ def render_about_svg(
     meta = f"{location}  \u00b7  {followers} followers  \u00b7  {repos} repositories  \u00b7  \u2605 {stars} stars"
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="166" viewBox="0 0 840 166" role="img" aria-label="About {html.escape(name)}">
-  <style>
-    @keyframes blink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
-    .cursor {{ animation: blink 1.1s steps(1, end) infinite; }}
-  </style>
   <rect x="0.5" y="0.5" width="839" height="165" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
   <path d="{heading_d}" fill="{t['accent']}" shape-rendering="crispEdges"/>
-  <rect class="cursor" x="{cursor_x:g}" y="28" width="6" height="15.4" fill="{t['accent']}" shape-rendering="crispEdges"/>
   <text x="32" y="78" fill="{t['text']}" font-family="{FONT_STACK}" font-size="21" font-weight="800" letter-spacing="0.3">{html.escape(name.upper())}</text>
   <text x="32" y="102" fill="{t['subtext']}" font-family="{FONT_STACK}" font-size="13.5">{html.escape(bio)}</text>
   <text x="32" y="138" fill="{t['muted']}" font-family="{MONO_STACK}" font-size="11.5">{html.escape(meta)}</text>
@@ -254,12 +249,12 @@ def render_stats_svg(
         seq = _counting_steps(val, suffix)
         n = len(seq)
         if n == 1:
-            d = svg_pixel_text_path(seq[0], x=cx, y=22, px=3.6, spacing=1)
+            d = svg_pixel_text_path(seq[0], x=cx, y=22, px=3.0, spacing=1)
             groups.append(f'  <path d="{d}" fill="{t["text"]}" shape-rendering="crispEdges"/>')
         else:
             step_dur = 1.0 / n
             for s_idx, txt in enumerate(seq):
-                d = svg_pixel_text_path(txt, x=cx, y=22, px=3.6, spacing=1)
+                d = svg_pixel_text_path(txt, x=cx, y=22, px=3.0, spacing=1)
                 cls = f"c{c_idx}s{s_idx}"
                 if s_idx < n - 1:
                     start_p = s_idx * step_dur * 100
@@ -281,15 +276,15 @@ def render_stats_svg(
                     groups.append(f'  <path class="{cls}" d="{d}" fill="{t["text"]}" shape-rendering="crispEdges"/>')
 
         groups.append(
-            f'  <text x="{cx}" y="70" fill="{t["muted"]}" font-family="{MONO_STACK}" '
-            f'font-size="11.5" letter-spacing="1.1">{html.escape(label)}</text>'
+            f'  <text x="{cx}" y="66" fill="{t["muted"]}" font-family="{MONO_STACK}" '
+            f'font-size="11" letter-spacing="1.0">{html.escape(label)}</text>'
         )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="94" viewBox="0 0 840 94" role="img" aria-label="GitHub Statistics">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="88" viewBox="0 0 840 88" role="img" aria-label="GitHub Statistics">
   <style>
     {"".join(keyframes_css)}
   </style>
-  <rect x="0.5" y="0.5" width="839" height="93" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
+  <rect x="0.5" y="0.5" width="839" height="87" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
 {chr(10).join(groups)}
 </svg>
 """
@@ -410,15 +405,12 @@ def render_activity_svg(
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="202" viewBox="0 0 840 202" role="img" aria-label="GitHub Activity">
   <style>
-    @keyframes blink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
     @keyframes popIn {{ from {{ opacity: 0; transform: translateY(3px); }} to {{ opacity: 1; transform: translateY(0); }} }}
-    .cursor {{ animation: blink 1.1s steps(1, end) infinite; }}
     .cell {{ transition: filter 0.18s ease, stroke 0.18s ease; }}
     .cell:hover {{ filter: brightness(1.25); stroke: {t['accent']}; stroke-width: 1; }}
   </style>
   <rect x="0.5" y="0.5" width="839" height="201" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
   <path d="{heading_d}" fill="{t['accent']}" shape-rendering="crispEdges"/>
-  <rect class="cursor" x="{cursor_x:g}" y="28" width="6" height="15.4" fill="{t['accent']}" shape-rendering="crispEdges"/>
 {chr(10).join(cells_svg)}
   <g transform="translate(492, 62)">
     <text x="0" y="10" fill="{t['muted']}" font-family="{MONO_STACK}" font-size="10" letter-spacing="1">CURRENT STREAK</text>

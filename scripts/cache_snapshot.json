@@ -3,28 +3,32 @@
   "followers": 6,
   "public_repos": 10,
   "total_stars": 2,
-  "total_commits": 509,
+  "total_commits": 508,
   "pull_reqs": 0,
   "commit_lines": [
-    "Finance: Init",
-    "DSV_LAB: Exp01",
-    "DSV_LAB: 01-10",
-    "TBO: Map/Cards",
-    "LC: Time 1ms",
-    "Abacus: Polish",
-    "Abacus: Gemini",
-    "SafarSetu: API"
+    "PROFILE: feat: add P",
+    "Finance: Initial com",
+    "DSV_LAB_EX: Add numb",
+    "DSV_LAB_EX: Add lab",
+    "DSV_LAB_EX: Add file",
+    "TBO: update discover",
+    "LC: Updated stats",
+    "LC: Update README -"
   ],
   "languages": [
     "Python",
-    "Java",
     "HTML",
+    "Java",
     "Jupyter Notebook",
     "JavaScript",
-    "TypeScript",
-    "CSS"
+    "TypeScript"
   ],
   "repo_map": {
+    "Abhishek-Gond-1387": {
+      "language": "Python",
+      "description": null,
+      "stargazers_count": 1
+    },
     "Finance": {
       "language": null,
       "description": null,
@@ -64,11 +68,6 @@
       "language": "Jupyter Notebook",
       "description": null,
       "stargazers_count": 0
-    },
-    "Abhishek-Gond-1387": {
-      "language": null,
-      "description": null,
-      "stargazers_count": 1
     },
     "DSA-Code-Submission": {
       "language": null,
